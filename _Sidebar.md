@@ -10,8 +10,9 @@ _Liens temporaires au workshop actuelle_
 
 - [Attendants Info ](Objectives#participants)
 - [Certification](TF%23024)     
-
 - [Global Game jam](GlobalGameJam2018)
+
+- [Course (Back up)](CourseBackUp) 
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
