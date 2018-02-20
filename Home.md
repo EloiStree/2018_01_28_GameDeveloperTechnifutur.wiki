@@ -23,7 +23,18 @@ Name | LinkedIn | GitHub
 
 
 ### Artist
-Name | LinkedIn 
+Name | Contact 
 --- | --- 
-
+LORENZI Bruno	| [Portfolio](#)
+CLOOS Quentin	| [Portfolio](#)
+DEFERNEZ Emilie	| [Portfolio](#)
+SERVAIS Jean-Philippe	| [Portfolio](#)
+AOURIR Zorg	| [Portfolio](#)
+BRULL Alexandre	| [Portfolio](#)
+LOUIS Quentin	| [Portfolio](#)
+HUBERT Nicolas	| [Portfolio](#)
+HAMES franck	| [Portfolio](#)
+DE CLERCK Alexandre | [Portfolio](#)
+GRABSKI Violette | [Portfolio](#)
+MATHONET Loïc | [Portfolio](#)
 
