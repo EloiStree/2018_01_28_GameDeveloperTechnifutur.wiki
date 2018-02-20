@@ -1,22 +1,8 @@
 # Technifutur
 _Liens temporaires au workshop actuelle_
 - [Objectives](Objectives)     
-=> [**To Do Today**](ToDoToday) <=
-  - [5: 14-19 janvier](2018_01_19_ToDoToDay)
-  - [4: 8-12 janvier](2018_01_12_ToDoToday)
-  - [3: 3-5 janvier](2018_01_05_ToDoToday)
-  - [2: 18-21 décembre](2017_12_21_ToDoToday)
-  - [1: 11-15 décembre](2017_12_15_ToDoToday)
-
-## Divers
-- [Attendants Info ](Objectives#participants)
-- [Certification](TF%23024)     
-- [Global Game jam](GlobalGameJam2018)
-- [Course (Back up)](CourseBackUp) 
-
-#### Communication 
-- [Shared Code](https://codeshare.io/technifutur)  
-- [Discord](https://discord.gg/U4PpdEj)
+- [**All To Do Today**](AllToDoTodayInOne)
+- [Students Certification](https://docs.google.com/spreadsheets/d/1TI_-X7T4Dh67LKkINNmpfvuofxn3RCUhHVNInaRRUsw/edit#gid=1179261967)
 - [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 
 
