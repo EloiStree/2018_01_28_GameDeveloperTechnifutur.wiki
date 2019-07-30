@@ -1,11 +1,7 @@
-# Postmortem: Teaching Unity to developer 
+# Archive: Teaching Unity to developer 
 [![](https://blogs.unity3d.com/wp-content/uploads/2015/12/CinematicImageEffects_Blogpost_Screenshot_02.jpg)](https://youtu.be/8lWpnvNxs8k)
 
-_This repository is a postmortem of the good, the bad and the experiments I did during the teaching of my course a Technifutur. The wiki is public because my mistake is a learning for everyone that want to learn the way to teach by practicing instead of teaching by learning_
-
-## The students
-![Student group photo]()
-### Programmers
+## Programmers
 Name | LinkedIn | GitHub 
 --- | --- | ---
 [BARUDY	Diego](https://www.linkedin.com/in/diego-barudy-65b4a6aa/) | [LinkedIn](#) | [GitHub](#)
@@ -22,7 +18,7 @@ Name | LinkedIn | GitHub
 [LOUITON	Valery](https://www.linkedin.com/in/valery-louiton-455a24153/) | [LinkedIn](#) | [GitHub](#)
 
 
-### Artist
+## Artist
 Name | Contact 
 --- | --- 
 LORENZI Bruno	| [Portfolio](#)
